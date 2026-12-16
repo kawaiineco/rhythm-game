@@ -136,3 +136,11 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# SUSHI BEAT: 음악은 라이선스 문제로 올리지 않는다
+Assets/**/sushi_beat.ogg
+Assets/**/sushi_beat.ogg.meta
+
+# 플레이 기록, 맥 시스템 파일
+playtest_log.csv
+.DS_Store
